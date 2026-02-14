@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+
+id = "axis_constraints_in_edit_mode"
+version = "0.1.0"
+name = "Axis constraints in edit mode"
+tagline = "Axis constraints in edit mode"
+maintainer = "Julius Hilker"
+type = "add-on"
+
+blender_version_min = "5.0.1"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
